@@ -1,0 +1,7 @@
+Thuộc tính,Loại,Kiểm định,Thống kê,p-value,Cỡ ảnh hưởng,Thước đo ảnh hưởng,Mô tả,"Liên quan (p < 0,05)"
+JobInvolvement,rời rạc,Chi-square,28.49,2.863180636713418e-06,0.139,Cramér's V,tỷ lệ nghỉ cao nhất: 1 (33.7%),Có
+EnvironmentSatisfaction,rời rạc,Chi-square,22.5,5.123468906289425e-05,0.124,Cramér's V,tỷ lệ nghỉ cao nhất: 1 (25.4%),Có
+JobSatisfaction,rời rạc,Chi-square,17.51,0.0005563004510387556,0.109,Cramér's V,tỷ lệ nghỉ cao nhất: 1 (22.8%),Có
+WorkLifeBalance,rời rạc,Chi-square,16.33,0.0009725698845348821,0.105,Cramér's V,tỷ lệ nghỉ cao nhất: 1 (31.2%),Có
+RelationshipSatisfaction,rời rạc,Chi-square,5.24,0.1549724437105261,0.06,Cramér's V,tỷ lệ nghỉ cao nhất: 1 (20.7%),Không
+PerformanceRating,rời rạc,Chi-square,0.0,0.9900745465934576,0.0,Cramér's V,tỷ lệ nghỉ cao nhất: 4 (16.4%),Không

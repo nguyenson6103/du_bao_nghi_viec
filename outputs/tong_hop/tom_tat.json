@@ -1,0 +1,12 @@
+{
+  "mo_hinh_chinh_thuc": "Kết hợp 4 kỹ thuật",
+  "ly_do": "PR-AUC ngoài mẫu cao nhất (0.627) trong 4 kỹ thuật và mô hình kết hợp, trên cùng các fold CV",
+  "nguong_ket_hop": 0.5049,
+  "pr_auc_oof": {
+    "TV1 – Bagging": 0.5468,
+    "TV2 – Boosting": 0.5895,
+    "TV3 – Voting": 0.6258,
+    "TV4 – Stacking": 0.6152,
+    "Kết hợp 4 kỹ thuật": 0.6267
+  }
+}

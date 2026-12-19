@@ -1,0 +1,8 @@
+Thuộc tính,Loại,Kiểm định,Thống kê,p-value,Cỡ ảnh hưởng,Thước đo ảnh hưởng,Mô tả,"Liên quan (p < 0,05)"
+TotalWorkingYears,liên tục,Mann-Whitney U,100567.0,2.3995693647989518e-14,0.312,rank-biserial,trung vị nghỉ / ở lại: 7 / 10,Có
+YearsAtCompany,liên tục,Mann-Whitney U,102582.0,2.9161913699564144e-13,0.298,rank-biserial,trung vị nghỉ / ở lại: 3 / 6,Có
+YearsInCurrentRole,liên tục,Mann-Whitney U,105214.0,4.429559530312776e-12,0.28,rank-biserial,trung vị nghỉ / ở lại: 2 / 3,Có
+YearsWithCurrManager,liên tục,Mann-Whitney U,106361.5,1.806754258314441e-11,0.272,rank-biserial,trung vị nghỉ / ở lại: 2 / 3,Có
+NumCompaniesWorked,rời rạc,Chi-square,25.74,0.0022491782946850525,0.132,Cramér's V,tỷ lệ nghỉ cao nhất: 5 (25.4%),Có
+TrainingTimesLastYear,rời rạc,Chi-square,15.15,0.019147729860095133,0.102,Cramér's V,tỷ lệ nghỉ cao nhất: 0 (27.8%),Có
+YearsSinceLastPromotion,liên tục,Mann-Whitney U,134374.0,0.0411791057847264,0.08,rank-biserial,trung vị nghỉ / ở lại: 1 / 1,Có

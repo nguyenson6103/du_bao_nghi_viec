@@ -1,0 +1,48 @@
+{
+  "member": 1,
+  "member_label": "Phần 1 – Nguyễn Minh Phú (Bagging)",
+  "technique": "Bagging",
+  "n_train": 1470,
+  "model_name": "Random Forest",
+  "best_params": "max_depth=None, max_features=sqrt, min_samples_leaf=3",
+  "group": "Tích hợp",
+  "single_name": "Logistic Regression",
+  "significance": {
+    "so_lan_danh_gia": 25,
+    "tb_a": 0.5417130923899677,
+    "std_a": 0.05776275995654122,
+    "tb_b": 0.6163596779485835,
+    "std_b": 0.05273867480371955,
+    "chenh_lech": -0.07464658555861575,
+    "t": -2.50716861520985,
+    "p_value": 0.019342851557929842,
+    "a_thang": 3
+  },
+  "threshold": 0.31402217101025964,
+  "medium_ratio": 0.5,
+  "metrics": {
+    "Ngưỡng": 0.314,
+    "Accuracy": 0.8245,
+    "Precision": 0.4675,
+    "Recall": 0.6371,
+    "F1": 0.5393,
+    "ROC-AUC": 0.8088,
+    "PR-AUC": 0.5468,
+    "TN": 1061,
+    "FP": 172,
+    "FN": 86,
+    "TP": 151
+  },
+  "eval_on": "dự đoán ngoài mẫu (OOF) - 5-fold CV trên 1470 dòng",
+  "trained_at": "2026-12-08T22:39:08",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2"
+  },
+  "config": {
+    "imbalance": "class_weight",
+    "threshold_strategy": "f1",
+    "cv_folds": 5,
+    "feature_engineering": true
+  }
+}

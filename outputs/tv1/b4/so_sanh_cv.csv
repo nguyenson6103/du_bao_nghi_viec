@@ -1,0 +1,5 @@
+Mô hình,Nhóm,Số cấu hình,Tham số tốt nhất,PR-AUC,PR-AUC_std,ROC-AUC,ROC-AUC_std,F1,F1_std,Recall,Recall_std,Precision,Precision_std,Accuracy,Accuracy_std,Thời gian (s)
+Logistic Regression,Đơn,3,C=0.1,0.6139,0.0449,0.8282,0.0231,0.4959,0.0196,0.7341,0.0255,0.3746,0.0176,0.7592,0.013,0.3
+Random Forest,Tích hợp,12,"max_depth=None, max_features=sqrt, min_samples_leaf=3",0.5651,0.0629,0.8112,0.0258,0.4221,0.0318,0.3038,0.0213,0.709,0.1311,0.8653,0.0142,20.8
+Bagging (cây quyết định),Tích hợp,6,"estimator__max_depth=6, max_samples=0.5",0.5427,0.0447,0.8027,0.0292,0.4415,0.0203,0.3499,0.0307,0.619,0.1108,0.8571,0.0133,6.0
+Decision Tree,Đơn,3,max_depth=5,0.4236,0.0353,0.7338,0.0266,0.4451,0.0187,0.6078,0.0365,0.3526,0.0242,0.7551,0.0221,0.4

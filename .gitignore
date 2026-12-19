@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+b5_ung_dung/hr.db
+.DS_Store
+*.pyc

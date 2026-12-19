@@ -1,0 +1,9 @@
+Thuộc tính,Loại,Kiểm định,Thống kê,p-value,Cỡ ảnh hưởng,Thước đo ảnh hưởng,Mô tả,"Liên quan (p < 0,05)"
+OverTime,rời rạc,Chi-square,87.56,8.15842372153832e-21,0.244,Cramér's V,tỷ lệ nghỉ cao nhất: Yes (30.5%),Có
+JobRole,rời rạc,Chi-square,86.19,2.7524816380506575e-15,0.242,Cramér's V,tỷ lệ nghỉ cao nhất: Sales Representative (39.8%),Có
+JobLevel,rời rạc,Chi-square,72.53,6.634684715458957e-15,0.222,Cramér's V,tỷ lệ nghỉ cao nhất: 1 (26.3%),Có
+MonthlyIncome,liên tục,Mann-Whitney U,100620.5,2.9508309172888725e-14,0.311,rank-biserial,trung vị nghỉ / ở lại: 3202 / 5204,Có
+StockOptionLevel,rời rạc,Chi-square,60.6,4.379390336108353e-13,0.203,Cramér's V,tỷ lệ nghỉ cao nhất: 0 (24.4%),Có
+BusinessTravel,rời rạc,Chi-square,24.18,5.608614476449931e-06,0.128,Cramér's V,tỷ lệ nghỉ cao nhất: Travel_Frequently (24.9%),Có
+Department,rời rạc,Chi-square,10.8,0.004525606574479633,0.086,Cramér's V,tỷ lệ nghỉ cao nhất: Sales (20.6%),Có
+PercentSalaryHike,liên tục,Mann-Whitney U,140726.5,0.36551461755468617,0.037,rank-biserial,trung vị nghỉ / ở lại: 14 / 14,Không

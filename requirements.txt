@@ -1,0 +1,10 @@
+# Đã kiểm thử với Python 3.11: pandas 2.3.3 và 3.1.2, scikit-learn 1.9.1,
+# imbalanced-learn 0.14.2, matplotlib 3.11.2, streamlit 1.68.0, joblib 1.6.0, pytest 9.2.0
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.6
+imbalanced-learn>=0.13   # chỉ cần khi đặt IMBALANCE = "smote" trong config.py
+matplotlib>=3.9
+joblib>=1.3
+streamlit>=1.45
+pytest>=8

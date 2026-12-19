@@ -1,0 +1,7 @@
+Thuộc tính,Loại,Kiểm định,Thống kê,p-value,Cỡ ảnh hưởng,Thước đo ảnh hưởng,Mô tả,"Liên quan (p < 0,05)"
+Age,liên tục,Mann-Whitney U,106859.0,5.304342075341702e-11,0.269,rank-biserial,trung vị nghỉ / ở lại: 32 / 36,Có
+MaritalStatus,rời rạc,Chi-square,46.16,9.45551106034083e-11,0.177,Cramér's V,tỷ lệ nghỉ cao nhất: Single (25.5%),Có
+DistanceFromHome,liên tục,Mann-Whitney U,164225.5,0.0023870470273627984,0.124,rank-biserial,trung vị nghỉ / ở lại: 9 / 7,Có
+EducationField,rời rạc,Chi-square,16.02,0.006773980139025207,0.104,Cramér's V,tỷ lệ nghỉ cao nhất: Human Resources (25.9%),Có
+Gender,rời rạc,Chi-square,1.12,0.29057244902890855,0.028,Cramér's V,tỷ lệ nghỉ cao nhất: Male (17.0%),Không
+Education,rời rạc,Chi-square,3.07,0.5455253376565949,0.046,Cramér's V,tỷ lệ nghỉ cao nhất: 1 (18.2%),Không

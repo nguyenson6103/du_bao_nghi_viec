@@ -1,0 +1,42 @@
+bien,nhom,so_nv,so_nghi,ty_le_nghi
+BusinessTravel,Travel_Frequently,277,69,0.249
+BusinessTravel,Travel_Rarely,1043,156,0.15
+BusinessTravel,Non-Travel,150,12,0.08
+Department,Sales,446,92,0.206
+Department,Human Resources,63,12,0.19
+Department,Research & Development,961,133,0.138
+EducationField,Human Resources,27,7,0.259
+EducationField,Technical Degree,132,32,0.242
+EducationField,Marketing,159,35,0.22
+EducationField,Life Sciences,606,89,0.147
+EducationField,Medical,464,63,0.136
+EducationField,Other,82,11,0.134
+Gender,Male,882,150,0.17
+Gender,Female,588,87,0.148
+JobRole,Sales Representative,83,33,0.398
+JobRole,Laboratory Technician,259,62,0.239
+JobRole,Human Resources,52,12,0.231
+JobRole,Sales Executive,326,57,0.175
+JobRole,Research Scientist,292,47,0.161
+JobRole,Healthcare Representative,131,9,0.069
+JobRole,Manufacturing Director,145,10,0.069
+JobRole,Manager,102,5,0.049
+JobRole,Research Director,80,2,0.025
+MaritalStatus,Single,470,120,0.255
+MaritalStatus,Married,673,84,0.125
+MaritalStatus,Divorced,327,33,0.101
+OverTime,Yes,416,127,0.305
+OverTime,No,1054,110,0.104
+JobLevel,1,543,143,0.263
+JobLevel,3,218,32,0.147
+JobLevel,2,534,52,0.097
+JobLevel,5,69,5,0.072
+JobLevel,4,106,5,0.047
+StockOptionLevel,0,631,154,0.244
+StockOptionLevel,3,85,15,0.176
+StockOptionLevel,1,596,56,0.094
+StockOptionLevel,2,158,12,0.076
+JobSatisfaction,1,289,66,0.228
+JobSatisfaction,3,442,73,0.165
+JobSatisfaction,2,280,46,0.164
+JobSatisfaction,4,459,52,0.113

@@ -1,0 +1,48 @@
+{
+  "member": 4,
+  "member_label": "Phần 4 – Nguyễn Hùng Phương (Stacking)",
+  "technique": "Stacking",
+  "n_train": 1470,
+  "model_name": "Stacking (RF + GB + AdaBoost → LR, passthrough)",
+  "best_params": "final_estimator__C=0.1",
+  "group": "Tích hợp",
+  "single_name": "Logistic Regression",
+  "significance": {
+    "so_lan_danh_gia": 25,
+    "tb_a": 0.6271849879784995,
+    "std_a": 0.05389330078569238,
+    "tb_b": 0.6163596779485835,
+    "std_b": 0.05273867480371955,
+    "chenh_lech": 0.010825310029916067,
+    "t": 1.8769709503161967,
+    "p_value": 0.07273127862712776,
+    "a_thang": 21
+  },
+  "threshold": 0.7301427118116578,
+  "medium_ratio": 0.5,
+  "metrics": {
+    "Ngưỡng": 0.7301,
+    "Accuracy": 0.8728,
+    "Precision": 0.6302,
+    "Recall": 0.5105,
+    "F1": 0.5641,
+    "ROC-AUC": 0.83,
+    "PR-AUC": 0.6152,
+    "TN": 1162,
+    "FP": 71,
+    "FN": 116,
+    "TP": 121
+  },
+  "eval_on": "dự đoán ngoài mẫu (OOF) - 5-fold CV trên 1470 dòng",
+  "trained_at": "2026-12-08T22:45:36",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2"
+  },
+  "config": {
+    "imbalance": "class_weight",
+    "threshold_strategy": "f1",
+    "cv_folds": 5,
+    "feature_engineering": true
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "member": 2,
+  "member_label": "Phần 2 – Nguyễn Hùng Phương (Boosting)",
+  "technique": "Boosting",
+  "n_train": 1470,
+  "model_name": "AdaBoost",
+  "best_params": "estimator__max_depth=1, learning_rate=0.5, n_estimators=300",
+  "group": "Tích hợp",
+  "single_name": "Logistic Regression",
+  "significance": {
+    "so_lan_danh_gia": 25,
+    "tb_a": 0.6196786652215313,
+    "std_a": 0.06176503143653541,
+    "tb_b": 0.6163596779485835,
+    "std_b": 0.05273867480371955,
+    "chenh_lech": 0.0033189872729477866,
+    "t": 0.13646300192541588,
+    "p_value": 0.8925935287673288,
+    "a_thang": 11
+  },
+  "threshold": 0.4580825799977886,
+  "medium_ratio": 0.5,
+  "metrics": {
+    "Ngưỡng": 0.4581,
+    "Accuracy": 0.8374,
+    "Precision": 0.4966,
+    "Recall": 0.6245,
+    "F1": 0.5533,
+    "ROC-AUC": 0.8181,
+    "PR-AUC": 0.5895,
+    "TN": 1083,
+    "FP": 150,
+    "FN": 89,
+    "TP": 148
+  },
+  "eval_on": "dự đoán ngoài mẫu (OOF) - 5-fold CV trên 1470 dòng",
+  "trained_at": "2026-12-08T22:40:16",
+  "versions": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.1.2"
+  },
+  "config": {
+    "imbalance": "class_weight",
+    "threshold_strategy": "f1",
+    "cv_folds": 5,
+    "feature_engineering": true
+  }
+}
